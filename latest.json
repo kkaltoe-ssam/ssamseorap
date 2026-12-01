@@ -1,9 +1,9 @@
 {
- "ver": "6.5.7",
- "note": "라비에게 '우리 학교 이름 + 코드'라고 말하면 학교 설정이 한 번에",
- "size": 13479960,
- "sha1": "45d4d7941a32369ea90776f08adc1fbe02bcc819",
- "sha256": "7bf38e617f197cf03fddd847038db0b292a4d083ed308c34d516ee2d6eabaea3",
- "url": "https://github.com/kkaltoe-ssam/ssamseorap/releases/download/v6.5.7/ssamseorap.zip",
+ "ver": "6.5.8",
+ "note": "모든 앱'을 하는 일 이름 · 한 줄 설명 · 찾기 칸으로 다시 정리했어요",
+ "size": 13492254,
+ "sha1": "97474d32639d90ff6463b5dad302b50ab55f3bc7",
+ "sha256": "445c08cfe61858d4d1a04d53598f0c2a5371b900cc62f4088d3405e81803e940",
+ "url": "https://github.com/kkaltoe-ssam/ssamseorap/releases/download/v6.5.8/ssamseorap.zip",
  "page": "https://claude.ai/artifact/GocNTKe6rx4ymZqYGpGX8a"
 }
