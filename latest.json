@@ -1,9 +1,9 @@
 {
- "ver": "6.5.8",
- "note": "모든 앱'을 하는 일 이름 · 한 줄 설명 · 찾기 칸으로 다시 정리했어요",
- "size": 13492254,
- "sha1": "97474d32639d90ff6463b5dad302b50ab55f3bc7",
- "sha256": "445c08cfe61858d4d1a04d53598f0c2a5371b900cc62f4088d3405e81803e940",
- "url": "https://github.com/kkaltoe-ssam/ssamseorap/releases/download/v6.5.8/ssamseorap.zip",
+ "ver": "6.5.10",
+ "note": "라비 낙하산이 멈칫하지 않고 매끄럽게 · 검은 네모가 번쩍이지 않게",
+ "size": 13496265,
+ "sha1": "87fca4eadcbf29b325ed53f8fbe22ce7d87bb591",
+ "sha256": "24f6c0924e5fbd58a38db8318aeedef8dde0f30c342d9e5125c751a3af636059",
+ "url": "https://github.com/kkaltoe-ssam/ssamseorap/releases/download/v6.5.10/ssamseorap.zip",
  "page": "https://claude.ai/artifact/GocNTKe6rx4ymZqYGpGX8a"
 }
