@@ -1,9 +1,9 @@
 {
- "ver": "6.5.10",
- "note": "라비 낙하산이 멈칫하지 않고 매끄럽게 · 검은 네모가 번쩍이지 않게",
- "size": 13496265,
- "sha1": "87fca4eadcbf29b325ed53f8fbe22ce7d87bb591",
- "sha256": "24f6c0924e5fbd58a38db8318aeedef8dde0f30c342d9e5125c751a3af636059",
- "url": "https://github.com/kkaltoe-ssam/ssamseorap/releases/download/v6.5.10/ssamseorap.zip",
+ "ver": "6.6.0",
+ "note": "내 시간표 창도 최대화 · 크기 바꾸기 · 최대화한 채 탭 바꾸기 · 시간표가 저절로 튀어나오지 않게",
+ "size": 13502105,
+ "sha1": "cb0b917c0f60ca6d8506be920d246f8a1c5bcdd4",
+ "sha256": "38188ef89a46c2f453acd7afc928aa381b0eb459004862a94ea5019ab4271cb9",
+ "url": "https://github.com/kkaltoe-ssam/ssamseorap/releases/download/v6.6.0/ssamseorap.zip",
  "page": "https://claude.ai/artifact/GocNTKe6rx4ymZqYGpGX8a"
 }
