@@ -1,9 +1,9 @@
 {
- "ver": "6.6.0",
- "note": "내 시간표 창도 최대화 · 크기 바꾸기 · 최대화한 채 탭 바꾸기 · 시간표가 저절로 튀어나오지 않게",
- "size": 13502105,
- "sha1": "cb0b917c0f60ca6d8506be920d246f8a1c5bcdd4",
- "sha256": "38188ef89a46c2f453acd7afc928aa381b0eb459004862a94ea5019ab4271cb9",
- "url": "https://github.com/kkaltoe-ssam/ssamseorap/releases/download/v6.6.0/ssamseorap.zip",
+ "ver": "6.6.1",
+ "note": "새 앱 '누끼 따기' · 위젯이 버벅이지 않게 · 앱 창이 빨리 열리게 · 라비가 화면 끝에 부딪히면 찌부 · 산타 라비 아이콘!",
+ "size": 14738231,
+ "sha1": "014b1b4a366145b7ee73e9b2435127ea6fef6d7d",
+ "sha256": "86adcc2593cf77a95d155f62f0076b4c7f340e76585dd8fd57d39e658b815c4f",
+ "url": "https://github.com/kkaltoe-ssam/ssamseorap/releases/download/v6.6.1/ssamseorap.zip",
  "page": "https://claude.ai/artifact/GocNTKe6rx4ymZqYGpGX8a"
 }
