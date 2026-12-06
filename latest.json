@@ -1,9 +1,9 @@
 {
- "ver": "6.6.1",
- "note": "새 앱 '누끼 따기' · 위젯이 버벅이지 않게 · 앱 창이 빨리 열리게 · 라비가 화면 끝에 부딪히면 찌부 · 산타 라비 아이콘!",
- "size": 14738231,
- "sha1": "014b1b4a366145b7ee73e9b2435127ea6fef6d7d",
- "sha256": "86adcc2593cf77a95d155f62f0076b4c7f340e76585dd8fd57d39e658b815c4f",
- "url": "https://github.com/kkaltoe-ssam/ssamseorap/releases/download/v6.6.1/ssamseorap.zip",
+ "ver": "6.6.2",
+ "note": "학교 이름만 적으면 우리 학교 설정 받기 · 새로 연 앱은 늘 맨 앞 · 크리스마스 새 옷 4벌 · 김밥 먹는 라비 · 응원하는 라비 · 앱이 더 빨리 열려요 · 벽을 타고 스르르!",
+ "size": 15493695,
+ "sha1": "1dd4c5a31e3dc2edac5d4ad8888a06efbfb68449",
+ "sha256": "83d1bd43e9e44fc9cea20c0082368206b5f5f57e06fe13e5e05e7535d38d4484",
+ "url": "https://github.com/kkaltoe-ssam/ssamseorap/releases/download/v6.6.2/ssamseorap.zip",
  "page": "https://claude.ai/artifact/GocNTKe6rx4ymZqYGpGX8a"
 }
