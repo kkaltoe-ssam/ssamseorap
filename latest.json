@@ -1,9 +1,9 @@
 {
- "ver": "6.6.4",
- "note": "NEIS에서 시간표 찾기 — 적지 않고 눌러서 골라요",
- "size": 14675987,
- "sha1": "c9b0f4a22dbc635a6e97f0bf6e9a5ba71b804603",
- "sha256": "2186e22f6ff8034b9c9a150745e5b1b86dc4819958a6ca97bc2cf55ced394c1f",
- "url": "https://github.com/kkaltoe-ssam/ssamseorap/releases/download/v6.6.4/ssamseorap.zip",
+ "ver": "6.6.5",
+ "note": "주로 하는 일만 홈에 · 꼭 알아 둘 3가지 둘러보기 · 세특 반 전체 점검 · 세특 분석 근거 보기 · 성적 분석은 5등급제만 · 깨우면 기지개 켜는 라비",
+ "size": 14834425,
+ "sha1": "1d70e7cf30f374ff955395962760d1871c0ec8e7",
+ "sha256": "2b6215bbb167eab6ecc89205ce1290d503f4cef186233374dcc2a39bc23d2501",
+ "url": "https://github.com/kkaltoe-ssam/ssamseorap/releases/download/v6.6.5/ssamseorap.zip",
  "page": "https://claude.ai/artifact/GocNTKe6rx4ymZqYGpGX8a"
 }
