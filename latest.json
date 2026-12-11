@@ -1,9 +1,9 @@
 {
- "ver": "6.6.6",
- "note": "라비가 줄무늬 낙하산 타고 내려와요 · 모든 옷에서 김밥 먹고 기지개 켜요 · 라비 움직임이 더 부드럽게 · 글꼴 고르기",
- "size": 18503040,
- "sha1": "776deb07bf152bd74cc2e66f3dfda1b06e0a295a",
- "sha256": "493853ab2d454521e865baec417ce9605f2be594468d08acfc944cd891c9a016",
- "url": "https://github.com/kkaltoe-ssam/ssamseorap/releases/download/v6.6.6/ssamseorap.zip",
+ "ver": "6.6.7",
+ "note": "손글씨 디자인에서도 고딕 글꼴",
+ "size": 18503376,
+ "sha1": "a3464a81080b77efdfe664f17c021321c72dc58d",
+ "sha256": "138a2c5f05629691667898c17e37bc0b76eabbb4a092c15da10dd7c2e9470ab4",
+ "url": "https://github.com/kkaltoe-ssam/ssamseorap/releases/download/v6.6.7/ssamseorap.zip",
  "page": "https://claude.ai/artifact/GocNTKe6rx4ymZqYGpGX8a"
 }
