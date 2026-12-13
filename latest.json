@@ -1,9 +1,9 @@
 {
- "ver": "6.7.0",
- "note": "새 앱 '보고서 받기' (양식 만들기 → 학생이 낼 주소 · QR → 문구 초안) · 생기부 점검과 문구를 초·중·고 기준에 맞게 · 자라는 라비도 김밥 먹고 기지개 켜요 · 글꼴 하나로 · 앱이 훨씬 빨리 열려요",
- "size": 19057325,
- "sha1": "9653d7b20c6a00dd530ad3ac64ca2cb5fcfa1231",
- "sha256": "32d110b0b5e898a2d94b36708353abfce1ad96b18382316e6147be5f55c519f0",
- "url": "https://github.com/kkaltoe-ssam/ssamseorap/releases/download/v6.7.0/ssamseorap.zip",
+ "ver": "6.7.2",
+ "note": "보고서 받기에서 학생 목록이 안 나오던 것을 고쳤어요 · 자동 백업 비밀번호를 잊어도 새로 정할 수 있어요",
+ "size": 19105782,
+ "sha1": "cfc8570d5d672852b347f4e87953687679240384",
+ "sha256": "18669df8c747230843d4c7e010af35a9d9d45645f2961cfde99976c937e232eb",
+ "url": "https://github.com/kkaltoe-ssam/ssamseorap/releases/download/v6.7.2/ssamseorap.zip",
  "page": "https://claude.ai/artifact/GocNTKe6rx4ymZqYGpGX8a"
 }
