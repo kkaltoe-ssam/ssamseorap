@@ -1,9 +1,9 @@
 {
- "ver": "6.6.7",
- "note": "손글씨 디자인에서도 고딕 글꼴",
- "size": 18503376,
- "sha1": "a3464a81080b77efdfe664f17c021321c72dc58d",
- "sha256": "138a2c5f05629691667898c17e37bc0b76eabbb4a092c15da10dd7c2e9470ab4",
- "url": "https://github.com/kkaltoe-ssam/ssamseorap/releases/download/v6.6.7/ssamseorap.zip",
+ "ver": "6.7.0",
+ "note": "새 앱 '보고서 받기' (양식 만들기 → 학생이 낼 주소 · QR → 문구 초안) · 생기부 점검과 문구를 초·중·고 기준에 맞게 · 자라는 라비도 김밥 먹고 기지개 켜요 · 글꼴 하나로 · 앱이 훨씬 빨리 열려요",
+ "size": 19057325,
+ "sha1": "9653d7b20c6a00dd530ad3ac64ca2cb5fcfa1231",
+ "sha256": "32d110b0b5e898a2d94b36708353abfce1ad96b18382316e6147be5f55c519f0",
+ "url": "https://github.com/kkaltoe-ssam/ssamseorap/releases/download/v6.7.0/ssamseorap.zip",
  "page": "https://claude.ai/artifact/GocNTKe6rx4ymZqYGpGX8a"
 }
