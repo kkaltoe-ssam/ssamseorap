@@ -1,9 +1,9 @@
 {
- "ver": "6.7.3",
- "note": "공휴일 · 방학에는 수업 알림을 쉬어요 · 새 버전이 안 켜지면 저절로 되돌려요 · 파일 변환에 파일을 끌어다 놓아도 돼요 · 성적 · 세특 분석 예시를 보다가 내 자료가 지워지던 것 · 잘못 넣어도 쉽게 되돌려요 · 보고서 받기에 마감 날짜 · 받을 수업 · 바이트 정하기 · 글줄 사이가 넓어져 읽기 편해요 · 달력 아이콘 숫자가 달력 안에 딱 맞아요 · 라비 옷장의 크리스마스 옷을 한 묶음으로 · 쿠키 라비가 잠들 때 작아지던 것",
- "size": 19054372,
- "sha1": "e42809fa097f3b04fb064f29346c5b9646a8d8be",
- "sha256": "745eea1df4df448e5ab7e554a807b62dd9ac3b338095db06072a65d516094750",
- "url": "https://github.com/kkaltoe-ssam/ssamseorap/releases/download/v6.7.3/ssamseorap.zip",
+ "ver": "6.7.5",
+ "note": "쿠키 라비가 잠들 때 작아지던 것을 마저 고쳤어요",
+ "size": 19153311,
+ "sha1": "22b855e137522965499e4c61a7b5b82c978ac7d0",
+ "sha256": "b3c125760873be2c38ab6373451b2da7c09db3ad8bd095499765e76d8e7f3e52",
+ "url": "https://github.com/kkaltoe-ssam/ssamseorap/releases/download/v6.7.5/ssamseorap.zip",
  "page": "https://claude.ai/artifact/GocNTKe6rx4ymZqYGpGX8a"
 }
